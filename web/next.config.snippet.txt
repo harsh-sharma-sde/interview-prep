@@ -1,0 +1,10 @@
+Add ONE line to your existing web/next.config.ts (do not replace the file):
+
+import type { NextConfig } from "next";
+
+const nextConfig: NextConfig = {
+  output: "standalone",   // <-- add this line
+  // ...keep your existing options
+};
+
+export default nextConfig;
